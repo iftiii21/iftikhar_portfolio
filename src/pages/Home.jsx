@@ -29,12 +29,16 @@ function Home() {
 
           <div className="hero-actions">
             <Link to="/work" className="button-primary">
-              Explore my work <span>↗</span>
+            Explore my work <span>↗</span>
             </Link>
 
             <Link to="/about" className="button-secondary">
-              More about me
+            More about me
             </Link>
+
+            <a href="/resume.pdf" download="Syed_Iftikhar_Mehdi_Resume.pdf" className="button-secondary">
+            Download Resume <span>↓</span>
+            </a>
           </div>
 
           <div className="hero-socials">

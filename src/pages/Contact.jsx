@@ -34,9 +34,13 @@ function Contact() {
           </p>
         </div>
 
-        <a href={`mailto:${email}`} className="contact-email-link">
-          <span>{email}</span>
-          <ArrowUpRight size={24} />
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ifthikharsyed2111@gmail.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="contact-email-link"
+        >
+        <span>{email}</span>
+        <ArrowUpRight size={24} />
         </a>
 
         <button className="contact-copy-button" onClick={copyEmail}>

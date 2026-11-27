@@ -1,12 +1,24 @@
-
 import { useState } from 'react';
 import { NavLink } from 'react-router-dom';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, Sun, Moon, Monitor, Check } from 'lucide-react';
+import { useTheme } from '../ThemeContext';
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [themeOpen, setThemeOpen] = useState(false);
+
+  const { theme, changeTheme } = useTheme();
 
   const closeMenu = () => setMenuOpen(false);
+
+  const themeOptions = [
+    { value: 'dark', label: 'Dark', icon: Moon },
+    { value: 'light', label: 'Light', icon: Sun },
+    { value: 'system', label: 'System', icon: Monitor },
+  ];
+
+  const selectedTheme = themeOptions.find((option) => option.value === theme);
+  const SelectedIcon = selectedTheme.icon;
 
   return (
     <nav className="navbar">
@@ -22,9 +34,48 @@ function Navbar() {
         <NavLink to="/contact" onClick={closeMenu}>Contact</NavLink>
       </div>
 
-      <div className="nav-status">
-        <span className="status-dot"></span>
-        Open to opportunities
+      <div className="nav-right">
+        {/* Theme selector */}
+        <div className="theme-selector">
+          <button
+            className="theme-toggle"
+            onClick={() => setThemeOpen(!themeOpen)}
+            aria-label="Change theme"
+            aria-expanded={themeOpen}
+          >
+            <SelectedIcon size={18} />
+          </button>
+
+          {themeOpen && (
+            <div className="theme-dropdown">
+              <p className="theme-dropdown-label">Appearance</p>
+
+              {themeOptions.map((option) => {
+                const Icon = option.icon;
+
+                return (
+                  <button
+                    key={option.value}
+                    className={`theme-option ${theme === option.value ? 'selected' : ''}`}
+                    onClick={(event) => {
+                    changeTheme(option.value, event);
+                    setThemeOpen(false);
+                  }}
+                  >
+                    <Icon size={16} />
+                    <span>{option.label}</span>
+                    {theme === option.value && <Check size={15} />}
+                  </button>
+                );
+              })}
+            </div>
+          )}
+        </div>
+
+        <div className="nav-status">
+          <span className="status-dot"></span>
+          Open to opportunities
+        </div>
       </div>
 
       <button

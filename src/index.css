@@ -13,6 +13,22 @@
   --purple: #a78bfa;
   --orange: #ff8a50;
   --border: rgba(255, 255, 255, 0.09);
+  --nav-bg: rgba(10, 10, 13, 0.72);
+}
+
+/* LIGHT THEME */
+:root[data-theme='light'] {
+  color: #19171f;
+  background: #f7f6fa;
+
+  --bg: #f7f6fa;
+  --surface: #ffffff;
+  --text: #19171f;
+  --muted: #6f6b78;
+  --purple: #8057d8;
+  --orange: #e66e36;
+  --border: rgba(25, 23, 31, 0.12);
+  --nav-bg: rgba(247, 246, 250, 0.82);
 }
 
 * {
