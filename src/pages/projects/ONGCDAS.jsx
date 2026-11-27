@@ -16,25 +16,25 @@ const modules = [
     icon: Archive,
     title: 'Tape Management',
     description:
-      'Manage archive tape records, update existing information, and search through stored media records.',
+      'Create new archive records, update existing entries, search records and retrieve information through barcode-based lookup.',
   },
   {
     icon: FileText,
     title: 'Document Management',
     description:
-      'Organize document records and make archive information easier to maintain and access.',
+      'Manage document-related archive information and maintain organized records within the digital archive system.',
   },
   {
     icon: Layers,
     title: 'Report Management',
     description:
-      'Support report workflows, monthly reporting, and reminder notices.',
+      'Generate monthly reports based on date ranges and support reporting workflows through reminder notices.',
   },
   {
     icon: Users,
     title: 'User Management',
     description:
-      'Provide functionality for managing users and their access within the portal.',
+      'Manage user information and support user administration within the archive portal.',
   },
 ];
 
@@ -156,34 +156,37 @@ function ONGCDAS() {
 
             <div className="case-contributions">
               <article>
-                <h3>Application development</h3>
+                <h3>Record creation workflow</h3>
                 <p>
-                  Contributed to the development and functionality of the
-                  Digital Archive System web application.
+                  Implemented a multi-step record entry workflow where archive
+                  information is entered, reviewed and confirmed before being
+                  saved to the database.
                 </p>
               </article>
 
               <article>
-                <h3>Backend development</h3>
+                <h3>Backend & API development</h3>
                 <p>
-                  Worked with backend routes, server-side logic and
-                  application workflows.
+                  Worked on Express.js routes and backend logic to handle
+                  archive records, update operations and application workflows.
                 </p>
               </article>
 
               <article>
-                <h3>Database operations</h3>
+                <h3>Database integration</h3>
                 <p>
-                  Worked with PostgreSQL to support data storage,
-                  retrieval and application functionality.
+                  Worked with PostgreSQL queries, database schemas and data
+                  handling to ensure the backend functionality aligned with
+                  the application's database structure.
                 </p>
               </article>
 
               <article>
-                <h3>Search & retrieval</h3>
+                <h3>Barcode & search functionality</h3>
                 <p>
-                  Contributed to search and barcode-based retrieval
-                  functionality for archive records.
+                  Contributed to barcode generation, barcode-based record
+                  lookup and search functionality to make archive information
+                  easier to retrieve.
                 </p>
               </article>
             </div>
@@ -200,31 +203,31 @@ function ONGCDAS() {
             <h2>Tools behind the system.</h2>
 
             <div className="case-tech-grid">
-              <div>
-                <Database size={20} />
-                <span>PostgreSQL</span>
-              </div>
-              <div>
-                <Layers size={20} />
-                <span>Node.js</span>
-              </div>
-              <div>
-                <Code2Fallback />
-                <span>Express.js</span>
-              </div>
-              <div>
-                <FileText size={20} />
-                <span>JavaScript</span>
-              </div>
-              <div>
-                <Search size={20} />
-                <span>pgAdmin</span>
-              </div>
-              <div>
-                <Barcode size={20} />
-                <span>Barcode System</span>
-              </div>
+            <div>
+              <Layers size={20} />
+              <span>React</span>
             </div>
+            <div>
+              <Layers size={20} />
+              <span>Node.js</span>
+            </div>
+            <div>
+              <Code2Fallback />
+              <span>Express.js</span>
+            </div>
+            <div>
+              <FileText size={20} />
+              <span>JavaScript</span>
+            </div>
+            <div>
+              <Database size={20} />
+              <span>PostgreSQL</span>
+            </div>
+            <div>
+              <Search size={20} />
+              <span>pgAdmin</span>
+            </div>
+          </div>
           </div>
         </section>
 
@@ -237,16 +240,18 @@ function ONGCDAS() {
           <div className="case-section-content">
             <h2>More than building features.</h2>
             <p>
-              This internship helped me understand how software development
-              works beyond personal projects — working with existing
-              systems, understanding requirements, debugging issues,
-              managing data and developing solutions within an
-              organizational environment.
+              Working on this project gave me a better understanding of how
+              a real-world application is developed and maintained. I got to
+              work with an existing system, understand its requirements,
+              trace issues across the frontend, backend and database, and
+              implement changes that fit into the overall workflow.
             </p>
             <p>
-              It gave me practical exposure to backend development,
-              database-driven applications and the importance of
-              building software around real workflows.
+              It also improved my debugging skills and made me more comfortable
+              working with APIs, database operations and application logic.
+              Most importantly, I learned that building software isn't just
+              about making features work — it's about making them work reliably
+              within a larger system.
             </p>
           </div>
         </section>

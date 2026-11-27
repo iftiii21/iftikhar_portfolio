@@ -19,7 +19,7 @@ function Contact() {
   return (
     <main className="contact-page">
       <section className="contact-main">
-        <p className="section-eyebrow">05 — GET IN TOUCH</p>
+        <p className="section-eyebrow">04 — GET IN TOUCH</p>
 
         <div className="contact-heading">
           <h1>

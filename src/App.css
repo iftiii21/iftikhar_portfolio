@@ -386,6 +386,7 @@
   gap: 20px;
   margin-top: 55px;
   color: var(--muted);
+  transform: translateY(-25px);
 }
 
 .hero-socials a {
@@ -1084,6 +1085,10 @@
   border-radius: 100px;
 }
 
+:root[data-theme='light'] .project-tags span {
+  color: #625d6c;
+}
+
 /* Responsive */
 
 @media (max-width: 760px) {
@@ -1525,7 +1530,7 @@
 .experience-page {
   max-width: 1280px;
   margin: 0 auto;
-  padding: 100px 40px 60px;
+  padding: 120px 40px 60px;
 }
 
 .experience-header {
@@ -1868,7 +1873,7 @@
 .work-page {
   max-width: 1280px;
   margin: 0 auto;
-  padding: 100px 40px 60px;
+  padding: 120px 40px 60px;
 }
 
 .work-header {
@@ -3049,7 +3054,7 @@
 .contact-page {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 100px 40px 40px;
+  padding: 50px 40px 40px;
   min-height: calc(100vh - 80px);
   display: flex;
   flex-direction: column;
@@ -3279,6 +3284,16 @@
   border: none;
   color: var(--text);
   padding: 8px;
+}
+
+/* Mobile only — position theme button beside hamburger */
+@media (max-width: 600px) {
+  .nav-right {
+    position: absolute;
+    right: calc(5% + 46px);
+    top: 50%;
+    transform: translateY(-50%);
+  }
 }
 
 /* Tablet and mobile */
@@ -3664,4 +3679,18 @@
   ::view-transition-new(root) {
     animation-duration: 0.01ms;
   }
+}
+
+
+/* LIGHT THEME — EXPERIENCE TECH TABS */
+:root[data-theme='light'] .experience-tech-item {
+  color: #625b70;
+  background: rgba(128, 87, 216, 0.04);
+  border-color: rgba(25, 23, 31, 0.14);
+}
+
+:root[data-theme='light'] .experience-tech-item:hover {
+  color: #8057d8;
+  border-color: rgba(128, 87, 216, 0.4);
+  background: rgba(128, 87, 216, 0.08);
 }

@@ -16,25 +16,25 @@ const features = [
     icon: Send,
     title: 'Stop-and-Wait ARQ',
     description:
-      'Reliable packet delivery using acknowledgements, sequence numbers, and retransmission when packets are lost.',
+      'Send one packet at a time and wait for its acknowledgement before transmitting the next, with retransmission on timeout.',
   },
   {
     icon: Layers,
     title: 'Go-Back-N ARQ',
     description:
-      'Sliding-window transmission that allows multiple packets to be sent before receiving acknowledgements.',
+      'Use a sliding window to transmit multiple packets without waiting for individual acknowledgements, improving transmission efficiency.',
   },
   {
     icon: Timer,
     title: 'Timeout & Retransmission',
     description:
-      'Detect missing acknowledgements through timeout mechanisms and retransmit packets when required.',
+      'Use timeout mechanisms to detect unacknowledged transmissions and trigger retransmission when packets or acknowledgements are lost.',
   },
   {
     icon: ShieldCheck,
-    title: 'Error & Loss Handling',
+    title: 'Reliable Delivery',
     description:
-      'Handle unreliable network conditions while maintaining reliable data transfer over UDP.',
+      'Handle packet loss, acknowledgements and retransmissions to provide reliable data transfer on top of UDP.',
   },
 ];
 
@@ -181,34 +181,38 @@ function ReliableUDP() {
 
             <div className="case-contributions">
               <article>
-                <h3>Packet handling</h3>
+                <h3>Socket programming</h3>
                 <p>
-                  Structured data packets with the information needed
-                  to manage transmission and track packet progress.
+                  Implemented sender and receiver communication using UDP
+                  sockets in C, handling packet transmission and reception
+                  between endpoints.
                 </p>
               </article>
 
               <article>
-                <h3>Sequence numbers</h3>
+                <h3>Packet structure</h3>
                 <p>
-                  Track transmitted packets and distinguish new data
-                  from retransmitted packets.
+                  Designed packet structures to carry data and protocol
+                  information required for communication, including sequence
+                  numbers and acknowledgement handling.
                 </p>
               </article>
 
               <article>
-                <h3>Acknowledgements</h3>
+                <h3>Reliability mechanisms</h3>
                 <p>
-                  Use ACK packets to communicate successful reception
-                  between sender and receiver.
+                  Implemented acknowledgement-based delivery and timeout-driven
+                  retransmission to handle lost packets and recover from
+                  unsuccessful transmissions.
                 </p>
               </article>
 
               <article>
-                <h3>Sliding window</h3>
+                <h3>Sliding-window transmission</h3>
                 <p>
-                  Manage transmission windows to support multiple
-                  outstanding packets in Go-Back-N.
+                  Implemented Go-Back-N window-based transmission to allow
+                  multiple packets in transit while managing acknowledgements
+                  and retransmissions.
                 </p>
               </article>
             </div>
@@ -262,16 +266,19 @@ function ReliableUDP() {
           <div className="case-section-content">
             <h2>Understanding what reliability really means.</h2>
             <p>
-              This project helped me understand the mechanisms behind
-              reliable communication, including packet loss, sequence
-              numbering, acknowledgements, retransmission, and
-              sliding-window flow control.
+              Building this project helped me understand why UDP alone
+              isn't enough when reliable data delivery is required.
+              Implementing acknowledgements, sequence numbers and
+              retransmission made these networking concepts much clearer
+              than studying them only theoretically.
             </p>
+
             <p>
-              It also gave me practical experience working with
-              socket programming in C and understanding how transport
-              protocols behave when network delivery cannot be
-              guaranteed.
+              I also gained hands-on experience with C socket programming,
+              managing sender and receiver logic, handling packet loss and
+              implementing different approaches to reliable transmission.
+              It helped me connect the concepts I learned in computer
+              networks with how they actually work in code.
             </p>
           </div>
         </section>

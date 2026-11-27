@@ -78,6 +78,8 @@ function Navbar() {
         </div>
       </div>
 
+      
+
       <button
         className="nav-menu-toggle"
         onClick={() => setMenuOpen(!menuOpen)}

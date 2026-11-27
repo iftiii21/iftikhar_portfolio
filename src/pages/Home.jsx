@@ -1,4 +1,4 @@
-
+import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import { Link } from 'react-router-dom';
 
 function Home() {
@@ -48,7 +48,7 @@ function Home() {
               rel="noreferrer"
               aria-label="GitHub"
             >
-              GH
+              <FaGithub size={18} />
             </a>
 
             <a
@@ -57,14 +57,11 @@ function Home() {
               rel="noreferrer"
               aria-label="LinkedIn"
             >
-              in
+              <FaLinkedin size={18} />
             </a>
-
-            <span className="social-divider"></span>
-
-            <span className="hero-location">Based in India</span>
           </div>
-        </div>
+
+        </div> {/* closes hero-content */}
 
         {/* RIGHT VISUAL */}
         <div className="hero-visual">

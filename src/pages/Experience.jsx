@@ -41,7 +41,7 @@ function Experience() {
   return (
     <main className="experience-page">
       <header className="experience-header">
-        <p className="section-eyebrow">02 — EXPERIENCE</p>
+        <p className="section-eyebrow">03 — EXPERIENCE</p>
         <h1>
           Learning by doing.
           <br />

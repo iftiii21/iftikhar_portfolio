@@ -39,29 +39,33 @@ function About() {
         </div>
 
         <div className="about-intro-content">
-          <h2>
-            I'm Iftikhar, a developer in the making,
-            curious about how technology works
-            and how it can be used to solve real problems.
-          </h2>
+        <h2>
+          I'm Iftikhar — a computer science student who enjoys
+          building things, solving problems and figuring out how
+          software works under the hood.
+        </h2>
 
-          <p>
-            I'm currently pursuing my B.Tech in Computer Science
-            and Engineering with a specialization in AI & ML at KIIT.
-            I enjoy building software, exploring different areas
-            of development and learning by actually making things.
-          </p>
+        <p>
+          I'm pursuing my B.Tech in Computer Science and Engineering
+          with a specialization in AI & Machine Learning at KIIT.
+          My interests lie in software development, particularly
+          building web applications and understanding the systems
+          that make them work.
+        </p>
 
-          <p>
-            From working on full-stack applications during my internship
-            to experimenting with networking in C, I like projects
-            that challenge me to think beyond just writing code.
-          </p>
+        <p>
+          I've worked on a full-stack digital archive system during
+          my internship at ONGC, and I'm currently exploring areas
+          like networking, backend development and computer vision
+          through my own projects.
+        </p>
 
-          <p>
-            I'm still learning, still experimenting, and trying to
-            become a better engineer with every project I take on.
-          </p>
+        <p>
+          I learn best by building, breaking things, debugging them
+          and trying again. I'm still exploring where I want to
+          specialize, but I enjoy the process of turning an idea
+          into something that actually works.
+        </p>
         </div>
       </section>
 
@@ -157,7 +161,10 @@ function About() {
             <div className="interest-item">
               <span>01</span>
               <h3>Badminton</h3>
-              <p>Competitive badminton has been a part of my life for years.</p>
+              <p>
+                I've competed at the national level, and badminton has taught me
+                discipline, consistency and how to stay competitive.
+              </p>
             </div>
 
             <div className="interest-item">

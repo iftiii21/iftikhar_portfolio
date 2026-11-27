@@ -8,8 +8,8 @@ const projects = [
     title: 'Digital Archive System',
     subtitle: 'ONGC · Internship Project',
     description:
-      'A web-based archive management portal built to organize records, manage documents, and simplify information retrieval through search and barcode functionality.',
-    tags: ['Node.js', 'Express', 'PostgreSQL', 'Docker'],
+      'Contributed to a full-stack archive management portal featuring record management, database operations, document workflows, and barcode-based search and retrieval.',
+    tags: ['React', 'Node.js', 'Express', 'PostgreSQL'],
     category: 'FULL-STACK DEVELOPMENT',
     path: '/work/ongc-das',
     visual: 'project-visual-ongc',
@@ -19,7 +19,7 @@ const projects = [
     title: 'Reliable Data Transfer over UDP',
     subtitle: 'Computer Networks · C',
     description:
-      'A reliable data transfer implementation over UDP exploring packet delivery, acknowledgements, sequence numbers, retransmissions, and sliding-window protocols.',
+      'Built reliable data transfer mechanisms over UDP using Stop-and-Wait and Go-Back-N ARQ, with acknowledgements, sequence numbers, timeouts, and retransmissions.',
     tags: ['C', 'UDP', 'Stop-and-Wait', 'Go-Back-N'],
     category: 'NETWORKING',
     path: '/work/reliable-udp',
@@ -30,8 +30,8 @@ const projects = [
     title: 'AI Gesture Studio',
     subtitle: 'Computer Vision · Python',
     description:
-      'A desktop application that uses real-time hand tracking and gesture recognition to create an interactive computer vision experience.',
-    tags: ['Python', 'MediaPipe', 'CustomTkinter'],
+      'Exploring real-time hand tracking and gesture recognition through a Python desktop application using computer vision.',
+    tags: ['Python', 'MediaPipe', 'OpenCV', 'CustomTkinter'],
     category: 'AI & COMPUTER VISION',
     path: '/work/ai-gesture-studio',
     visual: 'project-visual-gesture',
@@ -42,7 +42,7 @@ function Work() {
   return (
     <main className="work-page">
       <header className="work-header">
-        <p className="section-eyebrow">03 — SELECTED WORK</p>
+        <p className="section-eyebrow">02  — SELECTED WORK</p>
 
         <h1>
           Things I've
