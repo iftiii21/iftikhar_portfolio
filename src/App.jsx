@@ -7,7 +7,9 @@ import About from './pages/About';
 import Work from './pages/Work';
 import Experience from './pages/Experience';
 import Contact from './pages/Contact';
-
+import ONGCDAS from './pages/projects/ONGCDAS';
+import ReliableUDP from './pages/projects/ReliableUDP';
+import AIGestureStudio from './pages/projects/AIGestureStudio';
 import './App.css';
 
 function App() {
@@ -24,6 +26,9 @@ function App() {
           <Route path="/work" element={<Work />} />
           <Route path="/experience" element={<Experience />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/work/ongc-das" element={<ONGCDAS />} />
+          <Route path="/work/reliable-udp" element={<ReliableUDP />} />
+          <Route path="/work/ai-gesture-studio" element={<AIGestureStudio />} />
         </Routes>
       </div>
     </BrowserRouter>
