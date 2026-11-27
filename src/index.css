@@ -77,3 +77,8 @@ span {
   background: var(--purple);
   color: #0a0a0d;
 }
+
+html,
+body {
+  overflow-x: clip;
+}
