@@ -1504,3 +1504,345 @@
   margin-bottom: 55px;
   color: var(--text);
 }
+
+
+
+/* ================================
+   EXPERIENCE PAGE
+================================ */
+
+.experience-page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 100px 40px 60px;
+}
+
+.experience-header {
+  margin-bottom: 90px;
+}
+
+.experience-header .section-eyebrow {
+  color: var(--purple);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  margin-bottom: 28px;
+}
+
+.experience-header h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(3rem, 7vw, 6rem);
+  line-height: 1.04;
+  letter-spacing: -0.065em;
+  font-weight: 600;
+}
+
+.experience-header h1 span {
+  color: #9995a4;
+}
+
+.experience-intro {
+  max-width: 620px;
+  margin-top: 30px;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+/* Internship overview */
+
+.experience-overview {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 130px;
+  background: rgba(255, 255, 255, 0.015);
+}
+
+.experience-company,
+.experience-project {
+  padding: 48px;
+}
+
+.experience-company {
+  border-right: 1px solid var(--border);
+}
+
+.experience-company-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  margin-bottom: 30px;
+}
+
+.experience-dot {
+  width: 8px;
+  height: 8px;
+  background: #a78bfa;
+  border-radius: 50%;
+  box-shadow: 0 0 12px rgba(167, 139, 250, 0.6);
+}
+
+.experience-company h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.experience-location {
+  color: var(--muted);
+  margin-bottom: 45px;
+}
+
+.experience-meta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.experience-meta span,
+.experience-small-label {
+  color: var(--muted);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+}
+
+.experience-meta p {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.experience-project {
+  background: rgba(167, 139, 250, 0.035);
+}
+
+.experience-project h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2rem;
+  letter-spacing: -0.04em;
+  margin: 24px 0 16px;
+}
+
+.experience-project > p:not(.experience-small-label) {
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 0.92rem;
+}
+
+.experience-project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.experience-project-tags span {
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  padding: 9px 13px;
+  color: #c2bacf;
+  font-size: 0.72rem;
+}
+
+/* What I worked on */
+
+.experience-work {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 70px;
+  margin-bottom: 130px;
+}
+
+.experience-section-heading .section-eyebrow {
+  color: var(--purple);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  margin-bottom: 25px;
+}
+
+.experience-section-heading h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2.3rem, 4vw, 3.8rem);
+  letter-spacing: -0.055em;
+  line-height: 1.08;
+  font-weight: 500;
+}
+
+.experience-responsibilities {
+  border-top: 1px solid var(--border);
+}
+
+.experience-responsibility {
+  display: grid;
+  grid-template-columns: 45px 1fr;
+  gap: 20px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.experience-number {
+  color: var(--purple);
+  font-size: 0.75rem;
+  padding-top: 5px;
+}
+
+.experience-responsibility h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.experience-responsibility p {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+/* Technologies */
+
+.experience-tech {
+  margin-bottom: 130px;
+}
+
+.experience-tech .experience-section-heading {
+  margin-bottom: 45px;
+}
+
+.experience-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.experience-tech-item {
+  padding: 15px 22px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.02);
+  color: #d3cedd;
+  font-size: 0.88rem;
+  transition: border-color 0.25s, background 0.25s, transform 0.25s;
+}
+
+.experience-tech-item:hover {
+  border-color: rgba(167, 139, 250, 0.45);
+  background: rgba(167, 139, 250, 0.06);
+  transform: translateY(-3px);
+}
+
+/* Takeaways */
+
+.experience-learning {
+  max-width: 850px;
+  padding: 55px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: linear-gradient(
+    135deg,
+    rgba(167, 139, 250, 0.06),
+    rgba(255, 138, 80, 0.025)
+  );
+  margin-bottom: 70px;
+}
+
+.experience-learning .section-eyebrow {
+  color: var(--purple);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  margin-bottom: 25px;
+}
+
+.experience-learning h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2.3rem, 4vw, 3.8rem);
+  letter-spacing: -0.055em;
+  margin-bottom: 25px;
+}
+
+.experience-learning > p:not(.section-eyebrow) {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+/* Footer strip */
+
+.experience-bottom {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid var(--border);
+  padding-top: 25px;
+  color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .experience-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-company {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .experience-work {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+}
+
+@media (max-width: 600px) {
+  .experience-page {
+    padding: 75px 22px 40px;
+  }
+
+  .experience-header {
+    margin-bottom: 55px;
+  }
+
+  .experience-company,
+  .experience-project {
+    padding: 28px;
+  }
+
+  .experience-meta {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .experience-overview,
+  .experience-learning {
+    border-radius: 14px;
+  }
+
+  .experience-overview {
+    margin-bottom: 85px;
+  }
+
+  .experience-work,
+  .experience-tech {
+    margin-bottom: 85px;
+  }
+
+  .experience-learning {
+    padding: 30px;
+  }
+
+  .experience-bottom {
+    font-size: 0.62rem;
+    gap: 15px;
+  }
+}
