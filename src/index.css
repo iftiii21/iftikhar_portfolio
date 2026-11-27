@@ -1,0 +1,79 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  color: #f1eff5;
+  background: #0a0a0d;
+
+  --bg: #0a0a0d;
+  --surface: #111116;
+  --text: #f1eff5;
+  --muted: #96939f;
+  --purple: #a78bfa;
+  --orange: #ff8a50;
+  --border: rgba(255, 255, 255, 0.09);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+body,
+button,
+a {
+  font-family: 'Inter', sans-serif;
+}
+
+button,
+a {
+  color: inherit;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--text);
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+p,
+span {
+  color: inherit;
+}
+
+::selection {
+  background: var(--purple);
+  color: #0a0a0d;
+}
