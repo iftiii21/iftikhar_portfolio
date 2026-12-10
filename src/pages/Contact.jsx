@@ -4,7 +4,7 @@ import { FaGithub, FaLinkedin } from 'react-icons/fa';
 function Contact() {
   const [copied, setCopied] = useState(false);
 
-  const email = 'ifthikharsyed2111@gmail.com';
+  const email = 'iftikharsyed2111@gmail.com';
 
   const copyEmail = async () => {
     try {
